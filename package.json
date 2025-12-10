@@ -1,0 +1,15 @@
+{
+  "name": "test-render-server",
+  "version": "1.0.0",
+  "description": "Simple Node.js server for Render",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["node", "express", "render"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
